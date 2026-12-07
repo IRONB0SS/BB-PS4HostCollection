@@ -532,73 +532,33 @@
             <!-- <p class="subtitle">Author: BlackArch</p> 
             <p class="description">برای شروع کار با هاست، نسخهٔ فریمور پلی‌استیشن ۴ خود را انتخاب کنید</p> -->
         </div>
-
+<!--
+<div class="version-card fw-505" onclick="selectFirmware('505')" tabindex="0" data-version="505">
+<div class="version-card fw-672" onclick="selectFirmware('arab')" tabindex="0" data-version="672">
+<div class="version-card fw-700" onclick="selectFirmware('700')" tabindex="0" data-version="700">
+<div class="version-card fw-900" onclick="selectFirmware('900psx8')" tabindex="0" data-version="900">
+-->
         <div class="version-selection">
             <div class="section-title">نسخهٔ فریمور خود را انتخاب کنید</div>
             <div class="version-grid">
-                <div class="version-card fw-505" onclick="selectFirmware('505')" tabindex="0" data-version="505">
-                    <div class="version-badge">فریمور</div>
-                    <div class="version-title">5.05 & 6.72</div>
-                    <div class="version-number">Pulse</div>
-                    <div class="version-description">
-                        
-                    </div>
-                </div>
 
-                <div class="version-card fw-672" onclick="selectFirmware('arab')" tabindex="0" data-version="672">
+                <div class="version-card fw-505" onclick="selectFirmware('arab')" tabindex="0" data-version="505">
                     <div class="version-badge">فریمور - پیشنهادی</div>
                     <div class="version-title">5.05-14.02</div>
                     <div class="version-number">ArabPixel</div>
                     <div class="version-description">
+                     بازهٔ فریمور 5.05 تا 14.02 - پیشنهادی
+                    </div>
+                </div>
+                
+                <div class="version-card fw-672" onclick="selectFirmware('713gh')" tabindex="0" data-version="672">
+                    <div class="version-badge">فریمور</div>
+                    <div class="version-title">5.05-14.02</div>
+                    <div class="version-number">GamerHack</div>
+                    <div class="version-description">
                      بازهٔ فریمور 5.05 تا 14.02    
                     </div>
                 </div>
-
-                <!-- <div class="version-card fw-700" onclick="selectFirmware('700')" tabindex="0" data-version="700">
-                    <div class="version-badge">فریمور</div>
-                    <div class="version-title">7.xx-8.xx</div>
-                    <div class="version-number">Pulse</div>
-                    <div class="version-description">
-                        بازهٔ فریمور 7.02 تا 8.52
-                    </div>
-                </div>
-
-                 <div class="version-card fw-900" onclick="selectFirmware('900psx8')" tabindex="0" data-version="900">
-                    <div class="version-badge">فریمور</div>
-                    <div class="version-title">9.xx</div>
-                    <div class="version-number">Pulse</div>
-                    <div class="version-description">
-                        بازهٔ فریمور 9.00 تا 9.60
-                    </div>
-                </div> -->
-                
-                <div class="version-card fw-700" onclick="selectFirmware('713gh')" tabindex="0" data-version="900">
-                    <div class="version-badge">فریمور</div>
-                    <div class="version-title">7.00-13.52</div>
-                    <div class="version-number">GamerHack</div>
-                    <div class="version-description">
-                    بازهٔ فریمور 7.00 تا 13.52
-                    </div>
-                </div>
-                <!--
-                 <div class="version-card fw-900" " onclick="selectFirmware('13xxraw')" tabindex="0" data-version="900">
-                    <div class="version-badge">فریمور</div>
-                    <div class="version-title">13.xx</div>
-                    <div class="version-number">Raw Game</div>
-                    <div class="version-description">
-                        بازهٔ فریمور 13.02 تا 13.52
-                    </div>
-                </div>
-                
-                <div class="version-card fw-505" onclick="selectFirmware('gameraw')" tabindex="0" data-version="900">
-                    <div class="version-badge">فریمور</div>
-                    <div class="version-title">11.50-13.00</div>
-                    <div class="version-number">Game Raw</div>
-                    <div class="version-description">
-                    بازهٔ فریمور 11.50 تا 13.00
-                    </div>
-                </div> -->
-
             </div>
         </div>
 
@@ -629,16 +589,12 @@
     <script>
         function selectFirmware(fw) {
             switch (fw) {
-                case '505':
-                    window.location.href = '505n672/version-selector.html';
-                    break;
                 case 'arab':
                     window.location.href = 'arab/index.html';
                     break;
                 case '713gh':
                     window.location.href = 'g2all/index.html';
                     break;
-                    break;    
             }
         }
 
