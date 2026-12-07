@@ -545,12 +545,12 @@
                     </div>
                 </div>
 
-                <div class="version-card fw-672" onclick="selectFirmware('900f')" tabindex="0" data-version="672">
-                    <div class="version-badge">فریمور</div>
-                    <div class="version-title">9.xx</div>
-                    <div class="version-number">Feyzee</div>
+                <div class="version-card fw-672" onclick="selectFirmware('arab')" tabindex="0" data-version="672">
+                    <div class="version-badge">فریمور - پیشنهادی</div>
+                    <div class="version-title">5.05-14.02</div>
+                    <div class="version-number">ArabPixel</div>
                     <div class="version-description">
-                     بازهٔ فریمور 7.02 تا 9.60    
+                     بازهٔ فریمور 5.05 تا 14.02    
                     </div>
                 </div>
 
@@ -580,7 +580,7 @@
                     بازهٔ فریمور 7.00 تا 13.52
                     </div>
                 </div>
-                
+                <!--
                  <div class="version-card fw-900" " onclick="selectFirmware('13xxraw')" tabindex="0" data-version="900">
                     <div class="version-badge">فریمور</div>
                     <div class="version-title">13.xx</div>
@@ -589,7 +589,7 @@
                         بازهٔ فریمور 13.02 تا 13.52
                     </div>
                 </div>
-                <!--
+                
                 <div class="version-card fw-505" onclick="selectFirmware('gameraw')" tabindex="0" data-version="900">
                     <div class="version-badge">فریمور</div>
                     <div class="version-title">11.50-13.00</div>
@@ -632,14 +632,12 @@
                 case '505':
                     window.location.href = '505n672/version-selector.html';
                     break;
-                case '900f':
-                    window.location.href = '900f/index.html';
+                case 'arab':
+                    window.location.href = 'arab/index.html';
                     break;
                 case '713gh':
                     window.location.href = 'g2all/index.html';
                     break;
-                case '13xxraw':
-                    window.location.href = 'raw/index.html';
                     break;    
             }
         }
